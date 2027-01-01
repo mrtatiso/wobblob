@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>wobblob</title>
+<meta name="description" content="Truénalos antes de que llenen la pantalla.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="wobblob">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-180.png">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<canvas id="c" aria-label="Blobs que caen. Tócalos para que truenen"></canvas><div id="bar"></div><div id="n" aria-hidden="true">0</div><div id="av" role="status"></div>
+<div class="t" id="ini"><h1>wobblob</h1><div class="row"><button class="chip main" id="ya">Empezar</button><button class="chip" id="mi">Con micrófono</button></div><p id="err" role="alert"></p></div>
+<div class="t" id="fin"><p id="co"></p><h1 id="al"></h1><ol id="frase" aria-label="Tus 15 palabras, en orden"></ol><div class="row"><button class="chip main" id="ver">Ver mis 15 palabras</button><button class="chip" id="vr">Ver el ruido</button></div><button class="q" id="otra">Otra vez</button><small>Uso no recomendado aún</small></div>
+<div id="pn" role="dialog" aria-label="El ruido" hidden><header><h2>El ruido</h2><button id="cx" aria-label="Cerrar">×</button></header><p id="st"></p><canvas id="ra" role="img" aria-label="El camino de cada blob y dónde se tocaron"></canvas>
+<div class="tr"><div><canvas id="q1"></canvas>Crudo<span id="u1"></span></div><div><canvas id="q2"></canvas>Licuado<span id="u2"></span></div><div><canvas id="q3"></canvas>Con el del sistema<span id="u3"></span></div></div>
+<div class="cab"><span>licuado</span><span>⊕ sistema</span><span>= sale</span></div><div id="tab"></div></div>
+<script src="js/blober.js"></script><script src="js/filtro.js"></script><script src="js/formas.js"></script>
+<script src="js/wobdoo.js"></script><script src="js/silabas.js"></script><script src="js/juego.js"></script>
+</body></html>
